@@ -4,3 +4,5 @@
     + [ ] Font size increased (Right-click on window title and go to properties)
 - [ ] Zoomit
 - [ ] Presentation
+- [ ] Azure Storage Emulator
+- [ ] Azure Portal page
